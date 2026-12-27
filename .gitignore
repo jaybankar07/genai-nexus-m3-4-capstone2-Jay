@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+data/
+**/traces/*
+!**/traces/.gitkeep
+!eval/traces/sample_*.jsonl
+__pycache__/
+*.pyc
+*.tmp
+*.log
+eval/results*.json
